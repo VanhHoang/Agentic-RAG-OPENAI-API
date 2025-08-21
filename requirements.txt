@@ -1,0 +1,12 @@
+flask
+flask_cors
+python-dotenv
+pymongo
+IPython
+sentence-transformers
+torch
+numpy
+werkzeug
+pydantic==2.7.4
+openai==1.55.3
+dnspython==2.4.2
